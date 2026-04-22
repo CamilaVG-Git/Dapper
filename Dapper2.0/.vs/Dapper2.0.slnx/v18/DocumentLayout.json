@@ -1,0 +1,95 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Dapper\\Dapper2.0\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C9F3F38-E440-463C-84F6-D92C9807B315}|Dapper2.0\\Dapper2.0.csproj|C:\\Users\\User\\Desktop\\Dapper\\Dapper2.0\\dapper2.0\\elementos\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C9F3F38-E440-463C-84F6-D92C9807B315}|Dapper2.0\\Dapper2.0.csproj|solutionrelative:dapper2.0\\elementos\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C9F3F38-E440-463C-84F6-D92C9807B315}|Dapper2.0\\Dapper2.0.csproj|C:\\Users\\User\\Desktop\\Dapper\\Dapper2.0\\dapper2.0\\elementos\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C9F3F38-E440-463C-84F6-D92C9807B315}|Dapper2.0\\Dapper2.0.csproj|solutionrelative:dapper2.0\\elementos\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C9F3F38-E440-463C-84F6-D92C9807B315}|Dapper2.0\\Dapper2.0.csproj|C:\\Users\\User\\Desktop\\Dapper\\Dapper2.0\\dapper2.0\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6C9F3F38-E440-463C-84F6-D92C9807B315}|Dapper2.0\\Dapper2.0.csproj|solutionrelative:dapper2.0\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C9F3F38-E440-463C-84F6-D92C9807B315}|Dapper2.0\\Dapper2.0.csproj|c:\\users\\user\\desktop\\dapper\\dapper2.0\\dapper2.0\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C9F3F38-E440-463C-84F6-D92C9807B315}|Dapper2.0\\Dapper2.0.csproj|solutionrelative:dapper2.0\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Dapper\\Dapper2.0\\Dapper2.0\\Form1.cs",
+              "RelativeDocumentMoniker": "Dapper2.0\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Dapper\\Dapper2.0\\Dapper2.0\\Form1.cs",
+              "RelativeToolTip": "Dapper2.0\\Form1.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAAwH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T22:19:36.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DB.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Dapper\\Dapper2.0\\Dapper2.0\\Elementos\\DB.cs",
+              "RelativeDocumentMoniker": "Dapper2.0\\Elementos\\DB.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Dapper\\Dapper2.0\\Dapper2.0\\Elementos\\DB.cs",
+              "RelativeToolTip": "Dapper2.0\\Elementos\\DB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T22:17:20.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Dapper\\Dapper2.0\\Dapper2.0\\Elementos\\Producto.cs",
+              "RelativeDocumentMoniker": "Dapper2.0\\Elementos\\Producto.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Dapper\\Dapper2.0\\Dapper2.0\\Elementos\\Producto.cs",
+              "RelativeToolTip": "Dapper2.0\\Elementos\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T22:17:07.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Dapper\\Dapper2.0\\Dapper2.0\\Form1.cs",
+              "RelativeDocumentMoniker": "Dapper2.0\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Dapper\\Dapper2.0\\Dapper2.0\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Dapper2.0\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T22:06:21.894Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
